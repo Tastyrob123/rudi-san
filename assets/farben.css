@@ -1,0 +1,115 @@
+/* Farbwelten 27.12.2026: weiss, creme, grau, je glatt und mit Leinen. a = Auftakt/Küche, b = helle Abschnitte, c = Leistungen */
+:root{--rot:#ce212e;--tinte:#211f18;--ag:#6d6b64;--webe:none}
+html[data-welt^=weiss]{--a:#ededec;--b:#ffffff;--c:#e0dfdc;--karte:#ffffff;--tief:#ededec}
+html[data-welt^=creme]{--a:#f2ece1;--b:#faf6ee;--c:#e8dfcf;--karte:#fbf8f1;--tief:#efe6d6}
+html[data-welt^=grau]{--a:#6d6b64;--b:#ededec;--c:#605e57;--karte:#f7f7f5;--tief:#dfdeda}
+/* vier Hintergründe zu Rudis Schwarz-Weiß-Bildern (Robert 27.12.2026) */
+html[data-welt^=kreide]{--a:#f1f2f3;--b:#ffffff;--c:#e2e4e6;--karte:#ffffff;--tief:#e4e6e8}
+html[data-welt^=silber]{--a:#cdd0d3;--b:#f4f5f6;--c:#bfc3c7;--karte:#ffffff;--tief:#dcdfe1}
+html[data-welt^=rauchblau]{--a:#b9c6d0;--b:#f1f4f6;--c:#a9b8c4;--karte:#ffffff;--tief:#d3dce2}
+html[data-welt^=salbei]{--a:#c2ccc0;--b:#f2f5f1;--c:#b2beb0;--karte:#ffffff;--tief:#d8dfd6}
+html:is([data-welt^=kreide],[data-welt^=silber],[data-welt^=rauchblau],[data-welt^=salbei]){--tinte:#1a1b1d;--ag:#5f6266}
+html[data-welt$=leinen]{--webe:repeating-linear-gradient(0deg,rgba(50,42,26,.06) 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,rgba(50,42,26,.05) 0 1px,transparent 1px 4px)}
+html:is([data-welt^=kreide],[data-welt^=silber],[data-welt^=rauchblau],[data-welt^=salbei])[data-welt$=leinen]{--webe:repeating-linear-gradient(0deg,rgba(20,26,32,.05) 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,rgba(20,26,32,.045) 0 1px,transparent 1px 4px)}
+html[data-welt=grau-leinen]{--webe-a:repeating-linear-gradient(0deg,rgba(255,255,255,.075) 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,rgba(20,18,12,.11) 0 1px,transparent 1px 4px)}
+
+/* Rollen je Fläche */
+.auftakt,.leiste,.kap{--tx:var(--tinte);--tx2:#4a4841;--ak:var(--rot);--li:rgba(33,31,24,.2)}
+html[data-welt^=grau] :is(.auftakt,.leiste,.kap.nacht,.kap.anthrazit){--tx:#f4f3f0;--tx2:#ebe9e4;--ak:#fff;--li:rgba(255,255,255,.4)}
+html:is([data-welt^=silber],[data-welt^=rauchblau],[data-welt^=salbei]) :is(.auftakt,.leiste,.kap.nacht,.kap.anthrazit){--tx2:#34373a;--ak:#8d0f1a}
+html,body{background:var(--a);color:var(--tinte)}
+/* Leinen nur im Auftakt und bei den Leistungen, die übrigen Abschnitte bleiben glatt (Robert 27.12.2026) */
+.auftakt{background:var(--webe-a,var(--webe)) var(--a);color:var(--tx)}
+.kap.nacht,.leiste.fest{background:var(--a);color:var(--tx)}
+.kap.hell{background:var(--b);color:var(--tx)}
+.kap.anthrazit{background:var(--webe-a,var(--webe)) var(--c);color:var(--tx)}
+.auftakt-text{background:none!important}
+
+/* Leiste */
+.leiste-nav a{color:var(--tx);font-weight:500}
+.leiste-nav a:hover{color:var(--ak)}
+.leiste-link{color:var(--ak);border-color:currentColor;font-weight:500}
+
+/* Logo */
+.wortmarke{display:block;width:100%;height:auto;color:inherit}
+.stempel{display:block;position:relative}
+.stempel img{width:100%;height:auto;object-fit:contain}
+.stempel-klein{color:var(--rot)}
+
+/* Auftakt */
+.auftakt-text{padding-top:clamp(84px,11vh,130px)}
+.logo-block{display:flex;flex-direction:column;align-items:center;width:100%}
+.stempel-gross{width:clamp(96px,15.5vh,176px);margin-bottom:clamp(20px,3.4vh,40px)}
+.auftakt h1{width:100%;margin:0;color:var(--tx);line-height:0;font-size:40px}
+.auftakt h1 .z{padding:0;margin:0}
+.auftakt .rolle{color:var(--tx2);margin-top:clamp(14px,2vh,24px);text-align:center;font-weight:500;letter-spacing:.18em;white-space:nowrap;font-size:clamp(13px,.95vw,16px)}
+.auftakt .rolle i{color:var(--ak)}
+.auftakt .vor{color:var(--ak);font-weight:500}
+.auftakt p.satz{color:var(--tx);margin-top:12px;font-weight:400;line-height:1.5}
+.auftakt .knopf{margin-top:clamp(20px,3.4vh,44px)}
+.schnell a{color:var(--tx);border-color:var(--li);font-weight:500}
+.schnell a:hover{color:var(--ak)}
+.foto{background:var(--tief)}
+
+/* Knopf */
+.knopf{background:linear-gradient(180deg,#d92a37,#c01c28);color:#fff;font-weight:500;box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 14px 26px -16px rgba(90,10,16,.7)}
+.knauf{background:#fff;box-shadow:none}
+.knauf svg{stroke:var(--rot)}
+
+/* Über mich, Stationen */
+.ich2 p{color:var(--tx2)}
+.st-karte{background:var(--karte);box-shadow:inset 0 1px 0 #fff,0 2px 0 rgba(33,31,24,.1),0 26px 44px -26px rgba(33,31,24,.4)}
+.st-karte::before{border-color:rgba(33,31,24,.2)}
+.st-karte .st-vor{color:var(--rot);font-weight:500}
+.st-karte .st-was{color:var(--ag)}
+.st-karte .st-trenner svg{color:#9c7c4f}
+
+/* Küche, Leistungen */
+.kueche2 .ku-kopf p{color:var(--tx2)}
+.kueche2 .ku-kopf .klein,.kueche2 h2 .k,.le-kopf .klein{color:var(--ak);font-weight:500}
+.karte{background:var(--karte);box-shadow:0 26px 44px -30px rgba(33,31,24,.5)}
+.karte h3{color:var(--tinte);font-weight:400}
+
+/* Kontakt */
+.stempel-kontakt{width:112px;margin-bottom:30px}
+.kontakt .wort{color:var(--tinte);line-height:0;font-size:40px;max-width:620px}
+.kontakt .wort .z{padding:0;margin:0}
+.kontakt .rolle{color:var(--rot);font-weight:500}
+.ko-liste .klein{color:var(--ag)}
+.ko-liste .zweit{grid-column:-2/-1;margin-top:-12px}
+@media (max-width:860px){.ko-liste .zweit{margin-top:6px}}
+.ko-liste a.wert:hover,.fuss-rechts a:hover{color:var(--rot)}
+.fuss{color:var(--ag)}
+@media (min-width:861px){.fuss{padding-right:64px}}
+@media (max-width:860px){.fuss{padding-bottom:90px}}
+.fuss .marke{width:150px;flex:none}
+
+/* Schreib-Fenster */
+body .rs-knopf{background:#fff;box-shadow:inset 0 0 0 1px rgba(33,31,24,.14),0 16px 30px -14px rgba(33,31,24,.55)}
+body .rs-knopf svg{width:20px;height:36px;color:var(--rot)}
+body .rs-fenster{background:#fff;color:var(--tinte);box-shadow:inset 0 0 0 1px rgba(33,31,24,.14),0 34px 60px -30px rgba(33,31,24,.6)}
+body .rs-marke svg{width:104px;height:auto;color:var(--tinte)}
+body .rs-zu{background:#ededec;color:var(--tinte)}
+body .rs-frage,body .rs-felder span{color:var(--ag)}
+body .rs-anlass button{background:#ededec}body .rs-anlass span{color:var(--tinte)}
+body .rs-anlass button.gewaehlt{box-shadow:inset 0 0 0 2px var(--rot)}
+body .rs-felder input,body .rs-felder textarea{background:#f6f6f5;color:var(--tinte);border-color:rgba(33,31,24,.2)}
+body .rs-felder input:focus,body .rs-felder textarea:focus{border-color:var(--rot)}
+body .rs-felder input::placeholder{color:#77746c}
+body .rs-wa{background:linear-gradient(180deg,#d92a37,#c01c28);color:#fff}
+body .rs-mail{color:var(--tinte);box-shadow:inset 0 0 0 1px rgba(33,31,24,.3)}
+
+/* Zähler zum Durchschalten */
+.wahl{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:80;display:flex;align-items:center;gap:4px;padding:5px;border-radius:999px;background:#211f18;color:#fff;font-size:15px;font-weight:400;line-height:1;box-shadow:0 14px 30px -14px rgba(0,0,0,.6);white-space:nowrap}
+.wahl button{all:unset;cursor:pointer;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-size:18px;background:#3a372f}
+.wahl button:focus-visible{outline:2px solid #fff}
+.wahl span{min-width:212px;text-align:center}
+
+@media (max-width:860px){
+  .auftakt-text{background:var(--webe-a,var(--webe)) var(--a)!important;padding-top:34px}
+  .leiste:not(.fest){background:none}
+  .stempel-gross{width:104px;margin-bottom:22px}
+  .auftakt .rolle{font-size:13px;letter-spacing:.07em;line-height:1.5}
+  .stempel-kontakt{width:92px}
+  .wahl{left:12px;transform:none;bottom:20px;font-size:14px}.wahl span{min-width:170px}
+}

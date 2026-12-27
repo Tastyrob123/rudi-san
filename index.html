@@ -1,17 +1,16 @@
 <!doctype html>
-<html lang="de" class="laed">
+<html lang="de" class="laed" data-welt="creme-leinen">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="canonical" href="https://rudisan.de/">
 <title>RUDI SAN · Rudolf Napieraj · Private Chef</title>
 <meta name="description" content="Rudolf Napieraj, Private Chef und Eventkoch mit 16 Jahren Berufserfahrung. Private Dining, exklusive Events, Business- und Firmenevents.">
-<meta name="theme-color" content="#121110">
-<link rel="icon" href="website/assets/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f2ece1">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,200..500&display=block">
-<link rel="preload" as="image" href="website/assets/bild/auftakt-1600.webp" imagesrcset="website/assets/bild/auftakt-800.webp 800w, website/assets/bild/auftakt-1600.webp 1600w" imagesizes="(max-width: 860px) 100vw, 36vw">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,200..700&display=block">
 <style>
 :root{
   --nacht:#121110;
@@ -54,18 +53,10 @@ h1,h2,h3,.gross{font-family:var(--schrift);font-weight:300;font-style:normal;fon
 .leiste-link{font-size:13px;letter-spacing:.26em;text-transform:uppercase;font-stretch:110%;font-weight:400;color:var(--champagner-hell);padding:10px 0;border-bottom:1px solid var(--linie-hell)}
 
 .marke{display:inline-flex;align-items:center;gap:14px}
-.marke svg{width:12px;height:25px;color:var(--champagner);flex:none}
-.zweig-gross{display:block;width:40px;height:clamp(52px,8vh,84px);color:var(--champagner);margin-bottom:clamp(14px,2.4vh,24px)}
-.zweig-kontakt{display:block;width:44px;height:92px;color:var(--gold-tief);margin-bottom:26px}
 
 
-/* Tapete: leichter Zweig im Rhythmus (Auftakt, Stationen, Kontakt) */
-.tapete-dunkel{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22180%22%20height%3D%22180%22%20viewBox%3D%220%200%20180%20180%22%3E%3Cg%20fill%3D%22%23c8ab7c%22%20color%3D%22%23c8ab7c%22%20opacity%3D%22.075%22%3E%3Cg%20transform%3D%22translate%2845%2045%29%20rotate%28-18%29%20scale%28.34%29%22%3E%3Cpath%20d%3D%22M0%2C50%20C0%2C20%203%2C-10%200%2C-48%22%20fill%3D%22none%22%20stroke%3D%22currentColor%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M0%2C30%20C-10%2C26%20-20%2C16%20-22%2C8%20C-12%2C8%20-4%2C18%200%2C30%20Z%22/%3E%3Cpath%20d%3D%22M0%2C18%20C10%2C14%2020%2C4%2022%2C-4%20C12%2C-4%204%2C6%200%2C18%20Z%22/%3E%3Cpath%20d%3D%22M0%2C4%20C-10%2C0%20-20%2C-10%20-22%2C-18%20C-12%2C-18%20-4%2C-8%200%2C4%20Z%22/%3E%3Cpath%20d%3D%22M0%2C-8%20C10%2C-12%2020%2C-22%2022%2C-30%20C12%2C-30%204%2C-20%200%2C-8%20Z%22/%3E%3Cpath%20d%3D%22M0%2C-20%20C-10%2C-24%20-20%2C-34%20-22%2C-42%20C-12%2C-42%20-4%2C-32%200%2C-20%20Z%22/%3E%3Cpath%20d%3D%22M0%2C-30%20C-6%2C-38%20-4%2C-48%200%2C-54%20C4%2C-48%206%2C-38%200%2C-30%20Z%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28135%20135%29%20rotate%2822%29%20scale%28.34%29%22%3E%3Cpath%20d%3D%22M0%2C50%20C0%2C20%203%2C-10%200%2C-48%22%20fill%3D%22none%22%20stroke%3D%22currentColor%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M0%2C30%20C-10%2C26%20-20%2C16%20-22%2C8%20C-12%2C8%20-4%2C18%200%2C30%20Z%22/%3E%3Cpath%20d%3D%22M0%2C18%20C10%2C14%2020%2C4%2022%2C-4%20C12%2C-4%204%2C6%200%2C18%20Z%22/%3E%3Cpath%20d%3D%22M0%2C4%20C-10%2C0%20-20%2C-10%20-22%2C-18%20C-12%2C-18%20-4%2C-8%200%2C4%20Z%22/%3E%3Cpath%20d%3D%22M0%2C-8%20C10%2C-12%2020%2C-22%2022%2C-30%20C12%2C-30%204%2C-20%200%2C-8%20Z%22/%3E%3Cpath%20d%3D%22M0%2C-20%20C-10%2C-24%20-20%2C-34%20-22%2C-42%20C-12%2C-42%20-4%2C-32%200%2C-20%20Z%22/%3E%3Cpath%20d%3D%22M0%2C-30%20C-6%2C-38%20-4%2C-48%200%2C-54%20C4%2C-48%206%2C-38%200%2C-30%20Z%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") !important;background-size:180px 180px !important;background-repeat:repeat !important}
-.tapete-hell{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22180%22%20height%3D%22180%22%20viewBox%3D%220%200%20180%20180%22%3E%3Cg%20fill%3D%22%239c7c4f%22%20color%3D%22%239c7c4f%22%20opacity%3D%22.085%22%3E%3Cg%20transform%3D%22translate%2845%2045%29%20rotate%28-18%29%20scale%28.34%29%22%3E%3Cpath%20d%3D%22M0%2C50%20C0%2C20%203%2C-10%200%2C-48%22%20fill%3D%22none%22%20stroke%3D%22currentColor%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M0%2C30%20C-10%2C26%20-20%2C16%20-22%2C8%20C-12%2C8%20-4%2C18%200%2C30%20Z%22/%3E%3Cpath%20d%3D%22M0%2C18%20C10%2C14%2020%2C4%2022%2C-4%20C12%2C-4%204%2C6%200%2C18%20Z%22/%3E%3Cpath%20d%3D%22M0%2C4%20C-10%2C0%20-20%2C-10%20-22%2C-18%20C-12%2C-18%20-4%2C-8%200%2C4%20Z%22/%3E%3Cpath%20d%3D%22M0%2C-8%20C10%2C-12%2020%2C-22%2022%2C-30%20C12%2C-30%204%2C-20%200%2C-8%20Z%22/%3E%3Cpath%20d%3D%22M0%2C-20%20C-10%2C-24%20-20%2C-34%20-22%2C-42%20C-12%2C-42%20-4%2C-32%200%2C-20%20Z%22/%3E%3Cpath%20d%3D%22M0%2C-30%20C-6%2C-38%20-4%2C-48%200%2C-54%20C4%2C-48%206%2C-38%200%2C-30%20Z%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28135%20135%29%20rotate%2822%29%20scale%28.34%29%22%3E%3Cpath%20d%3D%22M0%2C50%20C0%2C20%203%2C-10%200%2C-48%22%20fill%3D%22none%22%20stroke%3D%22currentColor%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M0%2C30%20C-10%2C26%20-20%2C16%20-22%2C8%20C-12%2C8%20-4%2C18%200%2C30%20Z%22/%3E%3Cpath%20d%3D%22M0%2C18%20C10%2C14%2020%2C4%2022%2C-4%20C12%2C-4%204%2C6%200%2C18%20Z%22/%3E%3Cpath%20d%3D%22M0%2C4%20C-10%2C0%20-20%2C-10%20-22%2C-18%20C-12%2C-18%20-4%2C-8%200%2C4%20Z%22/%3E%3Cpath%20d%3D%22M0%2C-8%20C10%2C-12%2020%2C-22%2022%2C-30%20C12%2C-30%204%2C-20%200%2C-8%20Z%22/%3E%3Cpath%20d%3D%22M0%2C-20%20C-10%2C-24%20-20%2C-34%20-22%2C-42%20C-12%2C-42%20-4%2C-32%200%2C-20%20Z%22/%3E%3Cpath%20d%3D%22M0%2C-30%20C-6%2C-38%20-4%2C-48%200%2C-54%20C4%2C-48%206%2C-38%200%2C-30%20Z%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") !important;background-size:180px 180px !important;background-repeat:repeat !important}
 .leiste-nav{position:absolute;left:50%;transform:translateX(-50%);display:flex;gap:clamp(18px,2.4vw,40px);white-space:nowrap}
 .leiste{justify-content:flex-end}
-.leiste-zweig{display:block;padding:4px 0}
-.leiste-zweig svg{display:block;width:13px;height:27px;color:var(--champagner)}
 .leiste-nav a{font-size:13px;letter-spacing:.26em;text-transform:uppercase;font-stretch:110%;font-weight:400;color:#cfc6b6;padding:10px 0;transition:color .5s ease}
 .leiste-nav a:hover{color:var(--champagner-hell)}
 @media (max-width:860px){.leiste-nav{visibility:hidden}}
@@ -255,18 +246,19 @@ h1,h2,h3,.gross{font-family:var(--schrift);font-weight:300;font-style:normal;fon
   .auf,.zl .z>span,.foto img{transform:none!important;transition:none!important}
 }
 
-/* Siegel seit 19.11.2026 (Fassung 75, Rudis Wahl): Ring mit RUDI SAN und PRIVATE CHEF, in der Mitte R, Zweig, S */
-.siegel-gross{display:block;width:clamp(64px,8vh,112px);height:clamp(64px,8vh,112px);margin-bottom:clamp(14px,2.4vh,24px);overflow:visible;--sg-fg:var(--hell);--sg-gold:var(--champagner)}
-.siegel-kontakt{display:block;width:118px;height:118px;margin-bottom:26px;overflow:visible;--sg-fg:var(--dunkel);--sg-gold:var(--gold-tief)}
-.marke svg.mono{width:34px;height:27px;overflow:visible;--sg-fg:currentColor;--sg-gold:var(--champagner)}
-.fuss .marke svg.mono{--sg-gold:var(--gold-tief)}
-.rs-knopf svg.mono{width:34px;height:27px;overflow:visible;--sg-fg:var(--hell);--sg-gold:var(--champagner)}
-.rs-marke svg.mono{width:22px;height:17px;overflow:visible;--sg-fg:currentColor;--sg-gold:var(--champagner)}
-@media (max-width:860px){.siegel-gross{width:78px;height:78px;margin-bottom:14px}.siegel-kontakt{width:96px;height:96px}}
 </style>
+<link rel="stylesheet" href="assets/farben.css">
+<link rel="stylesheet" href="assets/tafel.css">
+<style>@media (max-width:860px){.auftakt img[src*="/fenster-"]{object-position:50% 0}.auftakt img[src*="/sauce-"]{object-position:50% 10%}}@media (max-width:374px){.auftakt .rolle{font-size:11px;letter-spacing:.03em}}</style>
+<style>.kap.le-klein{scroll-margin-top:110px;padding-top:clamp(30px,2.8vw,44px);padding-bottom:calc(clamp(30px,2.8vw,44px) + var(--ecke))}
+.le-klein .innen{display:flex;align-items:baseline;justify-content:space-between;gap:24px 40px}
+.le-klein h2{font-size:15px;line-height:1.3;font-weight:500;letter-spacing:.18em;color:var(--ak)}
+.le-klein ul{list-style:none;display:flex;gap:clamp(24px,3.4vw,60px)}
+.le-klein li{font-stretch:125%;text-transform:uppercase;font-size:clamp(16px,1.35vw,22px);line-height:1.3;color:var(--tinte)}
+@media (max-width:1100px){.le-klein .innen,.le-klein ul{flex-direction:column;gap:12px}}</style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="zweig" viewBox="-26 -57 52 109"><g fill="currentColor"><path d="M0,50 C0,20 3,-10 0,-48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M0,30 C-10,26 -20,16 -22,8 C-12,8 -4,18 0,30 Z"/><path d="M0,18 C10,14 20,4 22,-4 C12,-4 4,6 0,18 Z"/><path d="M0,4 C-10,0 -20,-10 -22,-18 C-12,-18 -4,-8 0,4 Z"/><path d="M0,-8 C10,-12 20,-22 22,-30 C12,-30 4,-20 0,-8 Z"/><path d="M0,-20 C-10,-24 -20,-34 -22,-42 C-12,-42 -4,-32 0,-20 Z"/><path d="M0,-30 C-6,-38 -4,-48 0,-54 C4,-48 6,-38 0,-30 Z"/></g></symbol><symbol id="siegel" viewBox="-72 -72 144 144" overflow="visible"><circle r="64" fill="none" stroke="var(--sg-gold,#c8ab7c)" stroke-width="1"/><defs><path id="mpo1" d="M-52,0 A52,52 0 0 1 52,0"/><path id="mpu1" d="M-58,0 A58,58 0 0 0 58,0"/></defs><text font-size="10" fill="var(--sg-gold,#c8ab7c)" text-anchor="middle" style="font-family:Archivo;font-weight:500;letter-spacing:.32em"><textPath href="#mpo1" startOffset="50%">RUDI SAN</textPath></text><text font-size="7.5" fill="var(--sg-gold,#c8ab7c)" text-anchor="middle" style="font-family:Archivo;font-weight:500;letter-spacing:.32em"><textPath href="#mpu1" startOffset="50%">PRIVATE CHEF</textPath></text><text x="-36.27" y="10.29" font-size="30" fill="var(--sg-fg,#efe8db)" style="font-family:Archivo;font-weight:300;font-stretch:125%">R</text><g fill="var(--sg-gold,#c8ab7c)" color="var(--sg-gold,#c8ab7c)" transform="translate(0 1.19) scale(0.4771)"><path d="M0,50 C0,20 3,-10 0,-48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M0,30 C-10,26 -20,16 -22,8 C-12,8 -4,18 0,30 Z"/><path d="M0,18 C10,14 20,4 22,-4 C12,-4 4,6 0,18 Z"/><path d="M0,4 C-10,0 -20,-10 -22,-18 C-12,-18 -4,-8 0,4 Z"/><path d="M0,-8 C10,-12 20,-22 22,-30 C12,-30 4,-20 0,-8 Z"/><path d="M0,-20 C-10,-24 -20,-34 -22,-42 C-12,-42 -4,-32 0,-20 Z"/><path d="M0,-30 C-6,-38 -4,-48 0,-54 C4,-48 6,-38 0,-30 Z"/></g><text x="9.28" y="10.29" font-size="30" fill="var(--sg-fg,#efe8db)" style="font-family:Archivo;font-weight:300;font-stretch:125%">S</text></symbol><symbol id="mono" viewBox="-38 -30 76 60" overflow="visible"><text x="-36.27" y="10.29" font-size="30" fill="var(--sg-fg,#efe8db)" style="font-family:Archivo;font-weight:300;font-stretch:125%">R</text><g fill="var(--sg-gold,#c8ab7c)" color="var(--sg-gold,#c8ab7c)" transform="translate(0 1.19) scale(0.4771)"><path d="M0,50 C0,20 3,-10 0,-48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M0,30 C-10,26 -20,16 -22,8 C-12,8 -4,18 0,30 Z"/><path d="M0,18 C10,14 20,4 22,-4 C12,-4 4,6 0,18 Z"/><path d="M0,4 C-10,0 -20,-10 -22,-18 C-12,-18 -4,-8 0,4 Z"/><path d="M0,-8 C10,-12 20,-22 22,-30 C12,-30 4,-20 0,-8 Z"/><path d="M0,-20 C-10,-24 -20,-34 -22,-42 C-12,-42 -4,-32 0,-20 Z"/><path d="M0,-30 C-6,-38 -4,-48 0,-54 C4,-48 6,-38 0,-30 Z"/></g><text x="9.28" y="10.29" font-size="30" fill="var(--sg-fg,#efe8db)" style="font-family:Archivo;font-weight:300;font-stretch:125%">S</text></symbol></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="zweig" viewBox="-26 -57 52 109"><g fill="currentColor"><path d="M0,50 C0,20 3,-10 0,-48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M0,30 C-10,26 -20,16 -22,8 C-12,8 -4,18 0,30 Z"/><path d="M0,18 C10,14 20,4 22,-4 C12,-4 4,6 0,18 Z"/><path d="M0,4 C-10,0 -20,-10 -22,-18 C-12,-18 -4,-8 0,4 Z"/><path d="M0,-8 C10,-12 20,-22 22,-30 C12,-30 4,-20 0,-8 Z"/><path d="M0,-20 C-10,-24 -20,-34 -22,-42 C-12,-42 -4,-32 0,-20 Z"/><path d="M0,-30 C-6,-38 -4,-48 0,-54 C4,-48 6,-38 0,-30 Z"/></g></symbol><symbol id="wort" viewBox="11.6 56.2 100.6 13.1"><path id="wortpfad" fill="currentColor" d="M16.53,68.74h-4.89v-12.3h8.34q1.32,0,2.25.24t1.51.72.85,1.14.26,1.54q0,1.42-.59,2.17-.58.74-1.63,1.1.69.12,1.1.46.42.34.6.81.13.34.18.68.06.35.09.7.04.35.05.72.02.37.07.78.05.41.15.69.11.29.21.37v.18h-4.85q-.17-.28-.29-.83-.12-.56-.17-1.55-.03-.42-.1-.69-.08-.27-.22-.41-.13-.15-.35-.21-.21-.05-.5-.05h-2.07V68.74ZM19.3,61.69q.89,0,.89-.88,0-.42-.18-.64-.19-.22-.66-.22h-2.82v1.74H19.3ZM33.03,69.03q-1.59,0-2.82-.32-1.23-.31-2.06-1-.83-.68-1.25-1.74-.43-1.06-.43-2.54v-6.99h4.9v6.83q0,.49.07.85.06.35.25.59.19.24.51.35.33.11.85.11.99,0,1.33-.47.34-.47.34-1.43v-6.83h4.9v6.99q0,1.53-.44,2.6-.44,1.06-1.28,1.73-.85.67-2.08.97Q34.59,69.03,33.03,69.03ZM41.64,56.44h6.26q3.48,0,5.36,1.55,1.87,1.55,1.87,4.5,0,1.43-.47,2.59-.46,1.15-1.37,1.97-.91.81-2.29,1.25-1.37.44-3.18.44h-6.18V56.44ZM47.76,65.17q1.17,0,1.75-.59.59-.59.59-2.01,0-.73-.16-1.23-.17-.49-.47-.79-.3-.31-.75-.43-.44-.12-1-.12h-1.18v5.17H47.76ZM56.75,56.44h4.9v12.3h-4.9V56.44ZM75.59,69.03q-2.29,0-3.92-.48-1.62-.48-2.81-1.39l2.34-2.77q.41.33.84.57.43.25.95.41.52.16,1.14.24.62.07,1.38.07.86,0,1.16-.13.29-.13.29-.33c0-.09-.02-.17-.07-.23q-.06-.09-.24-.15-.18-.06-.5-.1-.31-.04-.83-.09-1.53-.16-2.66-.44-1.12-.27-1.85-.75-.73-.48-1.08-1.22-.35-.74-.35-1.82,0-2.24,1.49-3.23,1.5-.98,4.32-.98,1.07,0,1.93.1.86.09,1.56.27.69.18,1.23.43.55.24,1,.55l-2.01,2.75q-.52-.37-1.4-.59-.88-.22-2.05-.22-.83,0-1.11.09-.28.1-.28.28c0,.1.03.17.07.23q.06.08.27.14.2.05.57.09.36.04.98.09,1.43.13,2.51.42,1.09.28,1.81.79.72.5,1.09,1.27.37.76.37,1.85,0,1.11-.45,1.92-.45.81-1.26,1.34-.82.52-1.95.77Q76.94,69.03,75.59,69.03ZM86.43,68.74h-4.47l5.01-12.3h5.76l4.65,12.3h-5.19l-.55-1.71h-4.59L86.43,68.74ZM89.47,60.37l-1.3,3.58h2.46L89.47,60.37ZM98.62,56.44h5.45l3.71,5.68-.13-5.68h4.32v12.3h-5.14l-4.03-6.14.14,6.14h-4.32V56.44Z"/></symbol><symbol id="stempel" viewBox="51.4 6.2 20.8 37.8"><path fill="currentColor" d="M67.83,14.34c.07,2.55.17,3.95.32,4.74-3.02-.22-5.46-.3-7.4-.32,0-.11,0-.21,0-.33h-.09c.07-.35.13-.71.19-1.09h5.78v-1.39h-5.62c.05-.46.08-.94.1-1.43.15,0,.3,0,.46,0C63.43,14.52,65.56,14.47,67.83,14.34ZM61.14,29.05c-1-.01-2.02-.05-3.06-.12-.07.62-.09,1.1-.09,1.46h3.15V29.05ZM71.75,30.62c0,4.78.27,12.78-.36,12.84-1.21.11-11.61.2-14.3.18-5.77-.05-5.34-.43-5.4-.98-.24-2.17-.35-16.8-.04-25.67.32-9.27-.95-9.92,2.96-9.92,1.24,0,10.45-1.15,14.97.27,1.41.44,2.39-1.51,2.57,4.42C72.2,13.53,71.75,25.31,71.75,30.62ZM69.53,38.04c-.74-3.3-.2-7.41-.2-7.45l-1.15-.15v-.05h-5.64v-1.34c3.22-.04,5.77-.3,5.94-.32l-.14-1.39s-2.59.27-5.8.31v-.67h-1.4v.67c-1.84-.01-3.79-.12-5.57-.39l-.21,1.38c.43.06.88.12,1.33.17-.07.65-.1,1.17-.1,1.58h-1.38v1.4h1.53s0,.02.01.03l.09-.03h4.3v1.47l-6.43-.05.45,4.03c-.34.13-.55.23-.59.25l.59,1.26c.06-.03,6.32-2.87,13.69.12l.31-.75L69.53,38.04ZM69.11,19.15l.1-.33c.24.07.35.24.37.3-.15-.39-.29-2.63-.36-4.87.01,0,.02,0,.02,0l-.03-.46c0-.26-.01-.52-.02-.77h-.04s0-.16,0-.16c-2.96.21-5.7.28-8,.27,0-.13,0-.25,0-.38h-1.39c0,.12,0,.24,0,.36-3.37-.05-5.51-.25-5.55-.25l-.13,1.39s2.22.2,5.64.26c-.03.5-.06.98-.11,1.44h-4.77v1.39h4.6q-.12.76-.28,1.43c-3.25.04-4.63.3-4.73.32l.26,1.37s1.23-.22,4.05-.28c-.58,1.58-1.41,2.63-2.45,3.07l.54,1.28c1.29-.54,2.3-1.69,3.02-3.39.27.58.65,1.09,1.14,1.53,1.6,1.44,4.04,1.73,5.76,1.73,1.13,0,1.95-.12,2.03-.14l-.22-1.37s-4.48.68-6.65-1.26c-.44-.4-.76-.89-.95-1.47,2.17.02,4.96.13,8.48.41l.11-1.39C69.4,19.17,69.26,19.16,69.11,19.15ZM67.82,31.79h-5.28v1.48l3.9.03v1.4s-10.17-.08-10.17-.08l.25,2.18c2.34-.65,6.55-1.31,11.42.26C67.67,35.08,67.73,33.07,67.82,31.79Z"/></symbol></svg>
 
 <header class="leiste" id="leiste">
   <nav class="leiste-nav" aria-label="Abschnitte"><a href="#ich">Über mich</a><a href="#stationen">Stationen</a><a href="#kueche">Küche</a><a href="#leistungen">Leistungen</a></nav>
@@ -276,37 +268,37 @@ h1,h2,h3,.gross{font-family:var(--schrift);font-weight:300;font-style:normal;fon
 <main>
 
 <section class="auftakt" id="start">
-  <div class="auftakt-text tapete-dunkel">
-    <div class="oben">
-    <svg class="siegel-gross auf" style="--i:0" aria-hidden="true"><use href="#siegel"/></svg>
-    <p class="klein vor auf" style="--i:0">Rudolf Napieraj</p>
-    <h1 class="zl" aria-label="RUDI SAN"><span class="z"><span style="--i:1">RUDI</span></span><span class="z"><span style="--i:2">SAN</span></span></h1>
+  <div class="auftakt-text">
+    <div class="oben logo-block">
+    <span class="stempel stempel-gross auf" aria-hidden="true" style="--i:0"><img class="erstes" src="assets/logo/stempel-red.webp" width="400" height="714" alt="" decoding="sync"></span>
+    <h1 class="zl" aria-label="RUDI SAN"><span class="z"><span style="--i:1"><svg class="wortmarke" viewBox="0 0 100.6 13.1" aria-hidden="true"><use href="#wort"/></svg></span></span></h1>
+    <p class="klein rolle auf" style="--i:3">Private&nbsp;Chef<i>·</i><wbr>Event&nbsp;Chef<i>·</i><wbr>Fine&nbsp;Dining</p>
     </div>
     <div class="unten">
-    <p class="klein rolle auf" style="--i:3">Private&nbsp;Chef<i>·</i><wbr>Event&nbsp;Chef<i>·</i><wbr>Fine&nbsp;Dining</p>
-    <p class="satz auf" style="--i:4">Private Chef und Eventkoch mit 16 Jahren Berufserfahrung. Für private, geschäftliche und exklusive Veranstaltungen, international.</p>
+    <p class="klein vor auf" style="--i:3">Rudolf Napieraj</p>
+    <p class="satz auf" style="--i:4">Private Chef und Eventkoch für private, geschäftliche und exklusive Veranstaltungen, international.</p>
     <a class="knopf auf" style="--i:5" href="#kontakt" data-chat>Anfrage stellen <span class="knauf"><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4"/></svg></span></a>
     <div class="schnell auf" style="--i:6"><a href="tel:+491772117531">Anrufen</a><a href="https://wa.me/491772117531" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:napierajrudolf@gmail.com">E-Mail</a></div>
     </div>
   </div>
   <div class="wand">
-    <figure class="foto"><img class="erstes" src="website/assets/bild/portrait-1600.webp" srcset="website/assets/bild/portrait-800.webp 800w, website/assets/bild/portrait-1600.webp 1600w" sizes="(max-width: 860px) 60vw, 36vw" alt="Rudolf Napieraj" decoding="sync" fetchpriority="high" style="object-position:38% 35%"></figure>
-    <figure class="foto"><img class="erstes" src="website/assets/bild/fenster-800.webp" srcset="website/assets/bild/fenster-800.webp 800w, website/assets/bild/fenster-1600.webp 1600w" sizes="(max-width: 860px) 40vw, 24vw" alt="Teller beim Anrichten" decoding="sync"></figure>
-    <figure class="foto"><img class="erstes" src="website/assets/bild/sauce-800.webp" srcset="website/assets/bild/sauce-800.webp 800w, website/assets/bild/sauce-1600.webp 1600w" sizes="(max-width: 860px) 40vw, 24vw" alt="Sauce wird über ein Gericht gegossen" decoding="sync" style="object-position:50% 60%"></figure>
+    <figure class="foto"><img class="erstes" src="assets/rudi/portrait-1600.webp" sizes="(max-width: 860px) 60vw, 36vw" alt="Rudolf Napieraj in seiner Küche" decoding="sync" fetchpriority="high"></figure>
+    <figure class="foto"><img class="erstes" src="assets/rudi/fenster-800.webp" sizes="(max-width: 860px) 40vw, 24vw" alt="Rudolf Napieraj beim Anrichten" decoding="sync"></figure>
+    <figure class="foto"><img class="erstes" src="assets/rudi/sauce-800.webp" sizes="(max-width: 860px) 40vw, 24vw" alt="Rudolf Napieraj mit Schürze" decoding="sync"></figure>
   </div>
 </section>
 
-<section class="kap hell ich2 tapete-hell" id="ich">
+<section class="kap hell ich2" id="ich">
   <div class="innen ich2-raster">
     <div class="ich2-text">
-      <div class="tafel auf" data-auf><b data-zahl="16">16</b><span class="klein">Jahre in der<br>Gastronomie</span></div>
-      <h2 class="zl" data-auf aria-label="Ich bin Rudolf Napieraj."><span class="z"><span style="--i:0">Ich bin</span></span><span class="z"><span style="--i:1">Rudolf Napieraj.</span></span></h2>
+      <div class="platz16" data-tafel><div class="tx tx-teller1 da"><ul><li>Private Dining</li><li>Exklusive Events</li><li>Firmenevents</li></ul><figure class="rund foto da"><img src="assets/bild/gericht-1600.webp" alt="Angerichteter Teller, von oben" loading="lazy"></figure></div></div>
+      <h2 class="zl" data-auf aria-label="Rudolf Napieraj"><span class="z"><span style="--i:0">Rudolf Napieraj</span></span></h2>
       <p class="auf" data-auf style="--i:1">Seit 16 Jahren arbeite ich in der Gastronomie: in Fine-Dining-Restaurants, in der Hotellerie und als Eventkoch.</p>
       <p class="auf" data-auf style="--i:2">Heute koche ich als Private Chef und Eventkoch für private Gäste, Unternehmen, Hotels und Veranstalter. Mein Einsatzgebiet ist international.</p>
       <div class="streifen">
-        <figure class="foto" data-auf style="--i:0"><img src="website/assets/bild/pass-800.webp" srcset="website/assets/bild/pass-800.webp 800w, website/assets/bild/pass-1600.webp 1600w" sizes="(max-width: 860px) 33vw, 14vw" alt="Rudolf Napieraj beim Anrichten" loading="lazy" style="object-position:50% 30%"></figure>
-        <figure class="foto" data-auf style="--i:1"><img src="website/assets/bild/spritzbeutel-800.webp" srcset="website/assets/bild/spritzbeutel-800.webp 800w, website/assets/bild/spritzbeutel-1600.webp 1600w" sizes="(max-width: 860px) 33vw, 14vw" alt="Feinarbeit mit dem Spritzbeutel" loading="lazy"></figure>
-        <figure class="foto" data-auf style="--i:2"><img src="website/assets/bild/zwei-800.webp" srcset="website/assets/bild/zwei-800.webp 800w, website/assets/bild/zwei-1600.webp 1600w" sizes="(max-width: 860px) 33vw, 14vw" alt="Anrichten am Pass" loading="lazy"></figure>
+        <figure class="foto" data-auf style="--i:0"><img src="assets/bild/pass-800.webp" srcset="assets/bild/pass-800.webp 800w, assets/bild/pass-1600.webp 1600w" sizes="(max-width: 860px) 33vw, 14vw" alt="Rudolf Napieraj beim Anrichten" loading="lazy" style="object-position:50% 30%"></figure>
+        <figure class="foto" data-auf style="--i:1"><img src="assets/bild/spritzbeutel-800.webp" srcset="assets/bild/spritzbeutel-800.webp 800w, assets/bild/spritzbeutel-1600.webp 1600w" sizes="(max-width: 860px) 33vw, 14vw" alt="Feinarbeit mit dem Spritzbeutel" loading="lazy"></figure>
+        <figure class="foto" data-auf style="--i:2"><img src="assets/rudi/zwei-800.webp" srcset="assets/rudi/zwei-800.webp 800w, assets/rudi/zwei-1600.webp 960w" sizes="(max-width: 860px) 33vw, 14vw" alt="Rudolf Napieraj hinter dem Buffet" loading="lazy"></figure>
       </div>
     </div>
     <div class="st-karte" id="stationen">
@@ -337,62 +329,40 @@ h1,h2,h3,.gross{font-family:var(--schrift);font-weight:300;font-style:normal;fon
       </div>
     </div>
     <div class="teller drei">
-      <figure class="foto" data-auf style="--i:0"><img src="website/assets/bild/teller1-800.webp" srcset="website/assets/bild/teller1-800.webp 800w, website/assets/bild/teller1-1600.webp 1600w" sizes="(max-width: 860px) 50vw, 33vw" alt="Dessert, mit dem Brenner abgeflämmt" loading="lazy"></figure>
-      <figure class="foto" data-auf style="--i:1"><img src="website/assets/bild/teller5-800.webp" srcset="website/assets/bild/teller5-800.webp 800w, website/assets/bild/teller5-1600.webp 1600w" sizes="(max-width: 860px) 50vw, 33vw" alt="Angerichteter Teller mit grünem Rand" loading="lazy"></figure>
-      <figure class="foto" data-auf style="--i:2"><img src="website/assets/bild/teller2-800.webp" srcset="website/assets/bild/teller2-800.webp 800w, website/assets/bild/teller2-1600.webp 1600w" sizes="(max-width: 860px) 50vw, 33vw" alt="Letzter Schliff am Teller" loading="lazy"></figure>
-      <figure class="foto" data-auf style="--i:0"><img src="website/assets/bild/teller7-800.webp" srcset="website/assets/bild/teller7-800.webp 800w, website/assets/bild/teller7-1600.webp 1600w" sizes="(max-width: 860px) 50vw, 33vw" alt="Angerichteter Teller, von oben" loading="lazy"></figure>
-      <figure class="foto" data-auf style="--i:1"><img src="website/assets/bild/loeffel-800.webp" srcset="website/assets/bild/loeffel-800.webp 800w, website/assets/bild/loeffel-1600.webp 1600w" sizes="(max-width: 860px) 50vw, 33vw" alt="Dessert, mit dem Löffel vollendet" loading="lazy"></figure>
-      <figure class="foto" data-auf style="--i:2"><img src="website/assets/bild/tarte-800.webp" srcset="website/assets/bild/tarte-800.webp 800w, website/assets/bild/tarte-1600.webp 1600w" sizes="(max-width: 860px) 50vw, 33vw" alt="Angerichtetes Dessert" loading="lazy"></figure>
+      <figure class="foto" data-auf style="--i:0"><img src="assets/rudi/teller1-800.webp" srcset="assets/rudi/teller1-800.webp 800w, assets/rudi/teller1-1600.webp 1066w" sizes="(max-width: 860px) 50vw, 33vw" alt="Gebäck mit Creme auf einer ovalen Platte" loading="lazy"></figure>
+      <figure class="foto" data-auf style="--i:1"><img src="assets/rudi/teller5-800.webp" srcset="assets/rudi/teller5-800.webp 800w, assets/rudi/teller5-1600.webp 1600w" sizes="(max-width: 860px) 50vw, 33vw" alt="Angerichteter Teller, von oben" loading="lazy"></figure>
+      <figure class="foto" data-auf style="--i:2"><img src="assets/bild/teller2-800.webp" srcset="assets/bild/teller2-800.webp 800w, assets/bild/teller2-1600.webp 1600w" sizes="(max-width: 860px) 50vw, 33vw" alt="Letzter Schliff am Teller" loading="lazy"></figure>
+      <figure class="foto" data-auf style="--i:0"><img src="assets/rudi/teller7-800.webp" srcset="assets/rudi/teller7-800.webp 800w, assets/rudi/teller7-1600.webp 1200w" sizes="(max-width: 860px) 50vw, 33vw" alt="Sauce wird über ein Gericht gegeben" loading="lazy"></figure>
+      <figure class="foto" data-auf style="--i:1"><img src="assets/rudi/loeffel-800.webp" srcset="assets/rudi/loeffel-800.webp 800w, assets/rudi/loeffel-1600.webp 1600w" sizes="(max-width: 860px) 50vw, 33vw" alt="Angerichtete Teller auf dem Pass" loading="lazy"></figure>
+      <figure class="foto" data-auf style="--i:2"><img src="assets/rudi/tarte-800.webp" srcset="assets/rudi/tarte-800.webp 800w, assets/rudi/tarte-1600.webp 1200w" sizes="(max-width: 860px) 50vw, 33vw" alt="Drinks werden aufgegossen" loading="lazy"></figure>
     </div>
   </div>
 </section>
 
-<section class="kap anthrazit leistungen" id="leistungen">
-  <div class="innen">
-    <div class="le-kopf">
-      <h2 class="zl" data-auf aria-label="Leistungen"><span class="z"><span>Leistungen</span></span></h2>
-      <p class="klein auf" data-auf>Einsatzgebiet international</p>
-    </div>
-    <div class="le-raster">
-      <article class="karte auf" data-auf data-glanz style="--i:0">
-        <figure class="foto" data-auf style="--i:0"><img src="website/assets/bild/privatkueche-800.webp" srcset="website/assets/bild/privatkueche-800.webp 788w" sizes="(max-width: 860px) 100vw, 33vw" alt="Rudolf Napieraj als Private Chef in einer Küche zu Hause" loading="lazy" style="object-position:50% 25%"></figure>
-        <h3>Private Dining</h3>
-      </article>
-      <article class="karte auf" data-auf data-glanz style="--i:1">
-        <figure class="foto" data-auf style="--i:1"><img src="website/assets/bild/linie-800.webp" srcset="website/assets/bild/linie-800.webp 800w, website/assets/bild/linie-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 33vw" alt="Teller für einen Event, fertig angerichtet" loading="lazy"></figure>
-        <h3>Exklusive Events</h3>
-      </article>
-      <article class="karte auf" data-auf data-glanz style="--i:2">
-        <figure class="foto" data-auf style="--i:2"><img src="website/assets/bild/business-800.webp" srcset="website/assets/bild/business-800.webp 800w, website/assets/bild/business-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 33vw" alt="Lange, gedeckte Tafel" loading="lazy"></figure>
-        <h3>Business- und Firmenevents</h3>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="kap hell kontakt tapete-hell" id="kontakt">
+<section class="kap anthrazit le-klein" id="leistungen"><div class="innen"><h2>Leistungen</h2><ul><li>Private Dining</li><li>Exklusive Events</li><li>Business- und Firmenevents</li></ul></div></section>
+<section class="kap hell kontakt" id="kontakt">
   <div class="innen">
     <div class="ko-raster">
       <div>
-        <svg class="siegel-kontakt auf" data-auf aria-hidden="true"><use href="#siegel"/></svg>
-        <p class="wort gross zl" data-auf aria-label="RUDI SAN"><span class="z"><span style="--i:0">RUDI</span></span><span class="z"><span style="--i:1">SAN</span></span></p>
+        <span class="stempel stempel-kontakt auf" aria-hidden="true" data-auf><img src="assets/logo/stempel-red.webp" width="400" height="714" alt="" decoding="sync"></span>
+        <p class="wort gross zl" data-auf aria-label="RUDI SAN"><span class="z"><span><svg class="wortmarke" viewBox="0 0 100.6 13.1" aria-hidden="true"><use href="#wort"/></svg></span></span></p>
         <p class="klein rolle auf" data-auf style="--i:1">Rudolf Napieraj · Anfrage</p>
         <ul class="ko-liste">
           <li class="auf" data-auf style="--i:0"><span class="klein">Telefon</span><a class="wert" href="tel:+491772117531">+49 177 2117531</a></li>
           <li class="auf" data-auf style="--i:1"><span class="klein">E-Mail</span><a class="wert" href="mailto:napierajrudolf@gmail.com">napierajrudolf@gmail.com</a></li>
           <li class="auf" data-auf style="--i:2"><span class="klein">WhatsApp</span><a class="wert" href="https://wa.me/491772117531" target="_blank" rel="noopener">Nachricht schreiben</a></li>
-          <li class="auf" data-auf style="--i:3"><span class="klein">Instagram</span><a class="wert" href="https://www.instagram.com/rudi__san/" target="_blank" rel="noopener">@rudi__san</a></li>
+          <li class="auf" data-auf style="--i:3"><span class="klein">Instagram</span><a class="wert" href="https://www.instagram.com/rudi__san/" target="_blank" rel="noopener">@rudi__san</a><a class="wert zweit" href="https://www.instagram.com/dirtychicken.hannover/" target="_blank" rel="noopener">@dirtychicken.hannover</a></li>
         </ul>
       </div>
       <div class="paar">
-        <figure class="foto" data-auf style="--i:0"><img src="website/assets/bild/teller3-800.webp" srcset="website/assets/bild/teller3-800.webp 800w, website/assets/bild/teller3-1600.webp 1600w" sizes="(max-width: 860px) 50vw, 24vw" alt="Angerichteter Teller" loading="lazy"></figure>
-        <figure class="foto" data-auf style="--i:1"><img src="website/assets/bild/teller6-800.webp" srcset="website/assets/bild/teller6-800.webp 800w, website/assets/bild/teller6-1600.webp 1600w" sizes="(max-width: 860px) 50vw, 24vw" alt="Angerichteter Teller mit Wein" loading="lazy"></figure>
-        <figure class="foto" data-auf style="--i:2"><img src="website/assets/bild/teller4-800.webp" srcset="website/assets/bild/teller4-800.webp 800w, website/assets/bild/teller4-1600.webp 1600w" sizes="(max-width: 860px) 50vw, 24vw" alt="Dessert auf dunklem Tisch" loading="lazy"></figure>
+        <figure class="foto" data-auf style="--i:0"><img src="assets/rudi/teller3-800.webp" srcset="assets/rudi/teller3-800.webp 800w, assets/rudi/teller3-1600.webp 1600w" sizes="(max-width: 860px) 50vw, 24vw" alt="Burger auf einem Metallteller" loading="lazy"></figure>
+        <figure class="foto" data-auf style="--i:1"><img src="assets/rudi/teller6-800.webp" srcset="assets/rudi/teller6-800.webp 800w, assets/rudi/teller6-1600.webp 1600w" sizes="(max-width: 860px) 50vw, 24vw" alt="Gerichte auf Metalltellern, von oben" loading="lazy"></figure>
+        <figure class="foto" data-auf style="--i:2"><img src="assets/rudi/teller4-800.webp" srcset="assets/rudi/teller4-800.webp 800w, assets/rudi/teller4-1600.webp 1600w" sizes="(max-width: 860px) 50vw, 24vw" alt="Pommes mit Dip" loading="lazy"></figure>
       </div>
     </div>
     <footer class="fuss">
-      <span class="marke"><svg class="mono" aria-hidden="true"><use href="#mono"/></svg>RUDI SAN</span>
-      <span class="fuss-rechts"><span class="fuss-text">Rudolf Napieraj · Private Chef · Event Chef · Fine Dining</span><a href="website/impressum.html">Impressum</a><a href="website/datenschutz.html">Datenschutz</a></span>
+      <span class="marke" role="img" aria-label="RUDI SAN"><svg class="wortmarke" viewBox="0 0 100.6 13.1" aria-hidden="true"><use href="#wort"/></svg></span>
+      <span class="fuss-rechts"><span class="fuss-text">Rudolf Napieraj · Private Chef · Event Chef · Fine Dining</span><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></span>
     </footer>
   </div>
 </section>
@@ -443,19 +413,19 @@ h1,h2,h3,.gross{font-family:var(--schrift);font-weight:300;font-style:normal;fon
   },{passive:true});
 })();
 </script>
-<button class="rs-knopf" id="rs-knopf" type="button" aria-label="Rudi schreiben" aria-expanded="false" aria-controls="rs-fenster"><svg class="mono" aria-hidden="true"><use href="#mono"/></svg></button>
+<button class="rs-knopf" id="rs-knopf" type="button" aria-label="Rudi schreiben" aria-expanded="false" aria-controls="rs-fenster"><svg class="stempel-klein" viewBox="0 0 20.8 37.8" aria-hidden="true"><use href="#stempel"/></svg></button>
 <div class="rs-fenster" id="rs-fenster" role="dialog" aria-label="Rudi schreiben" aria-hidden="true">
-  <div class="rs-bilder"><img src="website/assets/bild/pass-800.webp" alt=""><img src="website/assets/bild/teller5-800.webp" alt=""><img src="website/assets/bild/loeffel-800.webp" alt=""></div>
+  <div class="rs-bilder"><img src="assets/bild/pass-800.webp" alt=""><img src="assets/rudi/teller5-800.webp" alt="Angerichteter Teller, von oben"><img src="assets/rudi/loeffel-800.webp" alt="Angerichtete Teller auf dem Pass"></div>
   <div class="rs-kopf">
-    <div><span class="rs-marke">RUDI SAN<svg class="mono" aria-hidden="true"><use href="#mono"/></svg></span><strong>Schreiben Sie mir direkt.</strong></div>
+    <div><span class="rs-marke" role="img" aria-label="RUDI SAN"><svg class="wortmarke" viewBox="0 0 100.6 13.1" aria-hidden="true"><use href="#wort"/></svg></span><strong>Schreiben Sie mir direkt.</strong></div>
     <button type="button" class="rs-zu" aria-label="Fenster schließen">×</button>
   </div>
   <div class="rs-inhalt">
     <p class="rs-frage">Worum geht es?</p>
     <div class="rs-anlass">
-      <button type="button" data-anlass="Private Dining"><img src="website/assets/bild/private-800.webp" alt=""><span>Private Dining</span></button>
-      <button type="button" data-anlass="Exklusives Event"><img src="website/assets/bild/events-800.webp" alt=""><span>Exklusive Events</span></button>
-      <button type="button" data-anlass="Business- oder Firmenevent"><img src="website/assets/bild/business-800.webp" alt=""><span>Business- und Firmenevents</span></button>
+      <button type="button" data-anlass="Private Dining"><img src="assets/bild/private-800.webp" alt=""><span>Private Dining</span></button>
+      <button type="button" data-anlass="Exklusives Event"><img src="assets/bild/events-800.webp" alt=""><span>Exklusive Events</span></button>
+      <button type="button" data-anlass="Business- oder Firmenevent"><img src="assets/rudi/business-800.webp" alt="Gedeckte Tafel mit Kerzen"><span>Business- und Firmenevents</span></button>
     </div>
     <div class="rs-felder">
       <label><span>Name</span><input id="rs-name" autocomplete="name" size="1"></label>
@@ -532,6 +502,7 @@ h1,h2,h3,.gross{font-family:var(--schrift);font-weight:300;font-style:normal;fon
   bauen();
 })();
 </script>
-<script src="website/besuch.js?v=1798106534" defer></script>
+
+<script src="besuch.js" defer></script>
 </body>
 </html>
