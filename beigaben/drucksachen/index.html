@@ -8,11 +8,11 @@
 <link rel="icon" href="../../marke/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../../schrift/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <style>@font-face{font-family:'Archivo';src:url('../../schrift/archivo.woff2') format('woff2');font-weight:100 900;font-stretch:62% 125%;font-style:normal;font-display:block}
-:root{--nacht:#121110;--anthrazit:#1b1a18;--creme:#f2ece1;--creme-tief:#e8dfcf;--gold:#c8a46a;--gold-tief:#9c7c4f;--hell:#efe8db;--dunkel:#1a1816;--karton:#8a8378;--linie:rgba(26,24,22,.14);--grau:#6b6358}
+:root{--nacht:#ce212f;--anthrazit:#211f18;--creme:#f2ece1;--creme-tief:#e2d8c6;--gold:#ce212e;--gold-tief:#ce212d;--hell:#fbf6ec;--dunkel:#211f18;--karton:#cfc3ae;--linie:rgba(33,31,24,.14);--grau:#6d6b64}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
 html.wartet body{visibility:hidden}
-body{margin:0;background:var(--creme);color:var(--dunkel);font:300 17px/1.6 'Archivo',sans-serif;font-synthesis:none;overflow-x:hidden}
+body{margin:0;background:var(--creme);color:var(--dunkel);font:300 17px/1.6 'Archivo',sans-serif;font-synthesis:none;overflow-x:clip}
 a{color:inherit}
 .leiste{display:flex;align-items:center;justify-content:space-between;gap:20px;max-width:1280px;margin:0 auto;padding:20px 40px;border-bottom:1px solid var(--linie)}
 .leiste .logo{height:48px;width:auto;display:block}
@@ -28,141 +28,163 @@ a{color:inherit}
 .stueck{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:52px;align-items:center;margin:0 0 64px}
 .karton{background:var(--karton);border-radius:8px;padding:7% 6%;display:flex;flex-direction:column;gap:22px;justify-content:center;min-height:360px}
 .reihe{display:flex;justify-content:center;align-items:center;gap:3.7%}
-.reihe img{display:block;height:auto;width:var(--w);filter:drop-shadow(0 10px 14px rgba(20,18,15,.3)) drop-shadow(0 2px 3px rgba(20,18,15,.24))}
-.karton.ohne .reihe img{filter:none}
+.reihe img{display:block;height:auto;width:var(--w);margin:var(--m,0);flex:none;max-width:none}
 .text .idee{font:500 13px/1 'Archivo';letter-spacing:.28em;text-transform:uppercase;color:var(--gold-tief);margin:0 0 16px}
 .text h3{hyphens:manual;font-weight:300;font-stretch:125%;text-transform:uppercase;font-size:clamp(24px,2.1vw,30px);line-height:1.1;margin:0 0 16px}
 .text .satz{font-size:18px;margin:0 0 12px}
 .text .wozu{font-size:16px;margin:0 0 16px;color:var(--grau)}
 .text .format{font:500 13px/1.5 'Archivo';letter-spacing:.14em;text-transform:uppercase;color:var(--gold-tief);margin:0 0 22px}
 .knoepfe{display:flex;flex-wrap:wrap;gap:10px}
-.knopf{display:inline-flex;align-items:center;gap:14px;text-decoration:none;background:linear-gradient(180deg,#2c2925,var(--nacht));color:var(--hell);border-radius:999px;padding:7px 8px 7px 22px;font:500 13px/1 'Archivo';letter-spacing:.16em;text-transform:uppercase;box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 6px 14px -6px rgba(18,17,16,.55);transition:transform .25s ease}
-.knopf i{width:30px;height:30px;border-radius:50%;background:linear-gradient(180deg,#f3e6cc,var(--gold));color:var(--nacht);display:grid;place-items:center;box-shadow:0 1px 2px rgba(0,0,0,.35)}
+.knopf{display:inline-flex;align-items:center;gap:14px;text-decoration:none;background:linear-gradient(180deg,#d92a37,#c01c28);color:#fff;border-radius:999px;padding:7px 8px 7px 22px;font:500 13px/1 'Archivo';letter-spacing:.16em;text-transform:uppercase;box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 6px 14px -6px rgba(150,20,30,.6);transition:transform .25s ease}
+.knopf i{width:30px;height:30px;border-radius:50%;background:linear-gradient(180deg,#fff,#f2ece1);color:#c01c28;display:grid;place-items:center;box-shadow:0 1px 2px rgba(0,0,0,.35)}
 .knopf svg{width:14px;height:14px}
 .knopf:hover{transform:translateY(-1px)}
 .weiter{max-width:1280px;margin:24px auto 0;padding:0 40px}
 .weiter h2{font-weight:300;font-stretch:125%;text-transform:uppercase;font-size:clamp(24px,2.4vw,32px);margin:0 0 22px;border-top:1px solid var(--linie);padding-top:26px}
 .wege{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .weg{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 20px;border-radius:10px;background:var(--creme-tief);text-decoration:none;font:500 13px/1.3 'Archivo';letter-spacing:.14em;text-transform:uppercase}
-.weg i{flex:none;width:30px;height:30px;border-radius:50%;background:var(--nacht);color:var(--gold);display:grid;place-items:center}
+.weg i{flex:none;width:30px;height:30px;border-radius:50%;background:var(--gold);color:#fff;display:grid;place-items:center}
 .weg svg{width:14px;height:14px}
 .schluss{max-width:1280px;margin:56px auto 0;padding:48px 40px 64px;border-top:1px solid var(--linie);display:flex;justify-content:space-between;align-items:center;gap:24px;color:var(--grau);font-size:14px}
 .schluss .logo{height:60px;width:auto}
-[data-a]{opacity:0;transform:translateY(36px);transition:opacity .8s ease,transform 1.2s cubic-bezier(.16,1,.3,1)}[data-a].da{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){[data-a]{opacity:1;transform:none;transition:none}}
+/* Bewegung beim Hereinkommen, aus dem Werkbank-Kit (werkbank.css) wie bei SanaBowl: hochschweben, reinzoomen, beim Scrollen leicht treiben */
+:root{--ein:cubic-bezier(.16,1,.3,1)}
+[data-a]{transition:opacity .9s var(--ein),transform 1.25s var(--ein);transition-delay:calc(var(--vz,0ms) + var(--i,0)*90ms)}
+[data-a="auf"]{opacity:0;transform:translateY(42px)}
+[data-a="schweb"]{opacity:0;transform:translateY(120px) rotate(var(--r0,0deg)) scale(.93);transition-duration:1.05s,1.7s}
+[data-a="gross"]{opacity:0;transform:scale(.92)}
+[data-a].da{opacity:1;transform:none}
+[data-a="schweb"].da{transform:rotate(var(--r,0deg))}
+[data-drift]{will-change:transform}
+@media (max-width:980px){.karton [data-a="schweb"]{transform:translateY(28px) scale(.97)}.karton [data-a="schweb"].da{transform:none}.stueck .text[data-a="auf"]{--vz:420ms;transform:translateY(18px)}.stueck .text[data-a="auf"].da{transform:none}}
+@media (prefers-reduced-motion:reduce){[data-a]{opacity:1!important;transform:rotate(var(--r,0deg))!important;transition:none!important}}
+/* Bühne im Auftakt: Stücke schweben neben dem Titel */
+.auftakt.mit{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:clamp(24px,3vw,56px);align-items:center;text-align:left}
+.auftakt.mit h1{margin:0 0 30px}
+.auftakt.mit>div{container-type:inline-size}
+@media (min-width:601px){.auftakt.mit h1{font-size:min(100px,calc(100cqi / var(--lw,8)))}}
+.auftakt.mit p.lead{margin:0}
+.buehne{position:relative;aspect-ratio:1/1.04;margin:-3% -4% -3% 0}
+.buehne .st{position:absolute;display:block;height:auto;max-width:none}
+@media (max-width:980px){.auftakt.mit{grid-template-columns:1fr;text-align:center}.auftakt.mit h1{margin:0 auto 30px}.auftakt.mit p.lead{margin:0 auto}.buehne{aspect-ratio:1/.98;margin:0 auto;width:min(100%,640px)}}
 @media (max-width:900px){.stueck{grid-template-columns:1fr;gap:26px;margin-bottom:56px}.karton{min-height:0}.wege{grid-template-columns:1fr}}
 @media (max-width:600px){body{font-size:16px}.leiste{padding:14px 16px}.leiste .logo{height:40px}.auftakt{padding:52px 16px 20px}.auftakt h1{font-size:clamp(24px,7.4vw,46px)}.text h3{font-size:22px}.kopf h2{font-size:24px}.gruppe{padding:44px 16px 4px}.kopf{flex-direction:column;gap:8px;margin-bottom:26px}.karton{padding:9% 6%;gap:14px}.weiter{padding:0 16px}.schluss{padding:40px 16px 56px;flex-direction:column;align-items:flex-start}}
 </style>
 <noscript><style>html.wartet body{visibility:visible}[data-a]{opacity:1;transform:none}</style></noscript>
 <script>
-(function(){var d=document.documentElement,f=false;function zeig(){if(!f){f=true;d.classList.remove('wartet')}}setTimeout(zeig,2600);
+(function(){var d=document.documentElement,f=false;function zeig(){if(!f){f=true;d.classList.remove('wartet');window.__los=1;dispatchEvent(new Event('los'))}}setTimeout(zeig,2600);
 document.addEventListener('DOMContentLoaded',function(){var h=innerHeight,w=[];document.querySelectorAll('img').forEach(function(i){var r=i.getBoundingClientRect();if(r.top<h&&r.bottom>0){i.loading='eager';if(!i.complete)w.push(new Promise(function(o){i.addEventListener('load',o);i.addEventListener('error',o)}))}});
 Promise.all(w.concat([document.fonts?document.fonts.ready:0])).then(zeig)});})();
 </script>
 </head>
 <body>
 <nav class="leiste"><img class="logo" src="../../markenbuch/dateien/rudi-san-wort-fuer-hell.svg" width="544" height="128" alt="RUDI SAN Private Chef"><a class="zur" href="../../werkbank/index.html#draussen">Zur Werkbank</a></nav>
-<header class="auftakt">
+<header class="auftakt mit"><div>
   <p class="zeile">Drucksachen · Ideen für RUDI SAN</p>
-  <h1>Visitenkarte und Briefpapier</h1>
+  <h1 style="--lw:9.6">Visitenkarte und Briefpapier</h1>
   <p class="lead">Visitenkarte, Briefpapier, Angebot und Rechnung, dazu Postkarten, Rezeptkarte und ein Block für die Küche. Jedes Stück liegt als PDF in Originalgrösse bereit.</p>
-</header>
-<section class="gruppe"><header class="kopf" data-a><h2>Zum Weitergeben</h2><p>Was Rudi vor einem Gespräch in die Hand gibt oder verschickt.</p></header><article class="stueck" id="visitenkarte" data-a>
-  <div class="karton"><div class="reihe"><img src="img/visitenkarte-vorn.webp?v=202611191559" width="966" height="627" alt="" decoding="sync" style="--w:48.17%"></div><div class="reihe"><img src="img/visitenkarte-hinten-hell.webp?v=202611191559" width="966" height="627" alt="" decoding="sync" style="--w:48.17%"><img src="img/visitenkarte-hinten-dunkel.webp?v=202611191559" width="966" height="624" alt="" decoding="sync" style="--w:48.17%"></div></div>
-  <div class="text">
+</div><div class="buehne" aria-hidden="true"><img class="st" src="img/b-briefbogen-erste.webp?v=202612281938" width="534" height="679" alt="" decoding="sync" data-a="schweb" data-drift="0.1" style="left:1.9%;top:1.9%;width:46.02%;margin:-7.93% 0 0 -7.93%;z-index:1;--i:1;--r:-5deg;--r0:-15deg"><img class="st" src="img/b-angebot-deckblatt.webp?v=202612281938" width="534" height="679" alt="" decoding="sync" data-a="schweb" data-drift="-0.12" style="left:32.0%;top:0.0%;width:46.02%;margin:-7.93% 0 0 -7.93%;z-index:2;--i:2;--r:5deg;--r0:15deg"><img class="st" src="img/b-block-notizen.webp?v=202612281938" width="507" height="643" alt="" decoding="sync" data-a="schweb" data-drift="0.14" style="left:62.0%;top:9.4%;width:43.70%;margin:-7.93% 0 0 -7.93%;z-index:3;--i:3;--r:9deg;--r0:27deg"><img class="st" src="img/b-umschlag-vorn.webp?v=202612281938" width="695" height="440" alt="" decoding="sync" data-a="schweb" data-drift="-0.06" style="left:3.8%;top:41.4%;width:59.95%;margin:-7.94% 0 0 -7.94%;z-index:4;--i:4;--r:-4deg;--r0:-12deg"><img class="st" src="img/b-postkarten-teller.webp?v=202612281938" width="615" height="490" alt="" decoding="sync" data-a="schweb" data-drift="0.09" style="left:43.2%;top:39.5%;width:52.97%;margin:-7.92% 0 0 -7.92%;z-index:5;--i:5;--r:6deg;--r0:18deg"><img class="st" src="img/b-visitenkarte-vorn.webp?v=202612281938" width="534" height="411" alt="" decoding="sync" data-a="schweb" data-drift="-0.1" style="left:65.8%;top:52.6%;width:46.02%;margin:-7.93% 0 0 -7.93%;z-index:6;--i:6;--r:-8deg;--r0:-24deg"><img class="st" src="img/b-rezeptkarte-karte.webp?v=202612281938" width="642" height="510" alt="" decoding="sync" data-a="schweb" data-drift="0.07" style="left:1.9%;top:62.0%;width:55.28%;margin:-7.92% 0 0 -7.92%;z-index:7;--i:7;--r:5deg;--r0:15deg"><img class="st" src="img/b-briefkarte-vorn.webp?v=202612281938" width="615" height="490" alt="" decoding="sync" data-a="schweb" data-drift="-0.08" style="left:33.8%;top:65.8%;width:52.97%;margin:-7.92% 0 0 -7.92%;z-index:8;--i:8;--r:-3deg;--r0:-9deg"><img class="st" src="img/b-visitenkarte-hinten-dunkel.webp?v=202612281938" width="534" height="410" alt="" decoding="sync" data-a="schweb" data-drift="0.12" style="left:63.9%;top:73.3%;width:46.02%;margin:-7.93% 0 0 -7.93%;z-index:9;--i:9;--r:7deg;--r0:21deg"></div></header>
+<section class="gruppe"><header class="kopf" data-a="auf"><h2>Zum Weitergeben</h2><p>Was Rudi vor einem Gespräch in die Hand gibt oder verschickt.</p></header><article class="stueck" id="visitenkarte">
+  <div class="karton" data-a="gross"><div class="reihe"><img src="img/s-visitenkarte-vorn.webp?v=202612281938" width="820" height="597" alt="" decoding="sync" data-a="schweb" style="--w:62.10%;--m:-6.97%;--i:1;--r0:4deg"></div><div class="reihe"><img src="img/s-visitenkarte-hinten-hell.webp?v=202612281938" width="820" height="597" alt="" decoding="sync" data-a="schweb" style="--w:62.10%;--m:-6.97%;--i:2;--r0:-6deg"><img src="img/s-visitenkarte-hinten-dunkel.webp?v=202612281938" width="820" height="595" alt="" decoding="sync" data-a="schweb" style="--w:62.10%;--m:-6.97%;--i:3;--r0:8deg"></div></div>
+  <div class="text" data-a="auf" style="--i:2">
     <p class="idee">Idee</p>
     <h3>Visitenkarte</h3>
-    <p class="satz">Vorn das Logo auf Anthrazit, hinten Name, Telefon, E-Mail, Instagram und der Code zur Micropage.</p>
-    <p class="wozu">Der Code führt auf die Micropage. Sobald die Domain feststeht, wird die neue Adresse eingesetzt.</p>
+    <p class="satz">Vorn das Logo auf Rot, hinten Name, Telefon, E-Mail, Instagram und der Code zu rudisan.de.</p>
+    <p class="wozu">Der Code führt auf rudisan.de.</p>
     <p class="format">85 × 55 mm · Vorder- und Rückseite, Rückseite hell oder dunkel</p>
-    <div class="knoepfe"><a class="knopf" href="pdf/rudi-san-visitenkarte.pdf?v=202611191559" target="_blank" rel="noopener"><span>PDF in Originalgrösse</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></i></a></div>
+    <div class="knoepfe"><a class="knopf" href="pdf/rudi-san-visitenkarte.pdf?v=202612281938" target="_blank" rel="noopener"><span>PDF in Originalgrösse</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></i></a></div>
   </div>
-</article><article class="stueck" id="briefbogen" data-a>
-  <div class="karton"><div class="reihe"><img src="img/briefbogen-erste.webp?v=202611191559" width="989" height="1400" alt="" decoding="async" loading=lazy style="--w:48.17%"><img src="img/briefbogen-folge.webp?v=202611191559" width="990" height="1400" alt="" decoding="async" loading=lazy style="--w:48.17%"></div></div>
-  <div class="text">
+</article><article class="stueck" id="briefbogen">
+  <div class="karton" data-a="gross"><div class="reihe"><img src="img/s-briefbogen-erste.webp?v=202612281938" width="820" height="1084" alt="" decoding="async" loading=lazy data-a="schweb" style="--w:62.10%;--m:-6.97%;--i:1;--r0:4deg"><img src="img/s-briefbogen-folge.webp?v=202612281938" width="820" height="1084" alt="" decoding="async" loading=lazy data-a="schweb" style="--w:62.10%;--m:-6.97%;--i:2;--r0:-6deg"></div></div>
+  <div class="text" data-a="auf" style="--i:2">
     <p class="idee">Idee</p>
     <h3>Briefbogen</h3>
     <p class="satz">Für Briefe, Bestätigungen und alles, was Rudi auf Papier schickt.</p>
-    <p class="wozu">Oben das Logo, unten Telefon, E-Mail und Instagram. Die Folgeseite trägt nur das Siegel.</p>
+    <p class="wozu">Oben das Logo, unten Telefon, E-Mail und Instagram. Die Folgeseite trägt nur den Stempel.</p>
     <p class="format">A4, 210 × 297 mm · Erst- und Folgeseite</p>
-    <div class="knoepfe"><a class="knopf" href="pdf/rudi-san-briefbogen.pdf?v=202611191559" target="_blank" rel="noopener"><span>PDF in Originalgrösse</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></i></a></div>
+    <div class="knoepfe"><a class="knopf" href="pdf/rudi-san-briefbogen.pdf?v=202612281938" target="_blank" rel="noopener"><span>PDF in Originalgrösse</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></i></a></div>
   </div>
-</article><article class="stueck" id="umschlag" data-a>
-  <div class="karton"><div class="reihe"><img src="img/umschlag-vorn.webp?v=202611191559" width="1400" height="702" alt="" decoding="async" loading=lazy style="--w:67.84%"></div><div class="reihe"><img src="img/umschlag-hinten.webp?v=202611191559" width="1400" height="702" alt="" decoding="async" loading=lazy style="--w:67.84%"></div></div>
-  <div class="text">
+</article><article class="stueck" id="umschlag">
+  <div class="karton" data-a="gross"><div class="reihe"><img src="img/s-umschlag-vorn.webp?v=202612281938" width="1079" height="633" alt="" decoding="async" loading=lazy data-a="schweb" style="--w:81.78%;--m:-6.97%;--i:1;--r0:4deg"></div><div class="reihe"><img src="img/s-umschlag-hinten.webp?v=202612281938" width="1079" height="633" alt="" decoding="async" loading=lazy data-a="schweb" style="--w:81.78%;--m:-6.97%;--i:2;--r0:-6deg"></div></div>
+  <div class="text" data-a="auf" style="--i:2">
     <p class="idee">Idee</p>
     <h3>Umschlag</h3>
     <p class="satz">Passend zu Briefbogen, Angebot und Briefkarte.</p>
-    <p class="wozu">Vorn oben links das Logo und rechts das Feld für die Anschrift, hinten schliesst die dunkle Klappe mit dem Siegel.</p>
+    <p class="wozu">Vorn oben links das Logo und rechts das Feld für die Anschrift, hinten schliesst die rote Klappe mit dem Stempel.</p>
     <p class="format">DIN lang, 220 × 110 mm · vorn und hinten</p>
-    <div class="knoepfe"><a class="knopf" href="pdf/rudi-san-umschlag.pdf?v=202611191559" target="_blank" rel="noopener"><span>PDF in Originalgrösse</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></i></a></div>
+    <div class="knoepfe"><a class="knopf" href="pdf/rudi-san-umschlag.pdf?v=202612281938" target="_blank" rel="noopener"><span>PDF in Originalgrösse</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></i></a></div>
   </div>
-</article><article class="stueck" id="briefkarte" data-a>
-  <div class="karton"><div class="reihe"><img src="img/briefkarte-innen.webp?v=202611191559" width="1400" height="995" alt="" decoding="async" loading=lazy style="--w:48.17%"><img src="img/briefkarte-vorn.webp?v=202611191559" width="1400" height="995" alt="" decoding="async" loading=lazy style="--w:48.17%"></div></div>
-  <div class="text">
+</article><article class="stueck" id="briefkarte">
+  <div class="karton" data-a="gross"><div class="reihe"><img src="img/s-briefkarte-innen.webp?v=202612281938" width="820" height="636" alt="" decoding="async" loading=lazy data-a="schweb" style="--w:62.10%;--m:-6.97%;--i:1;--r0:4deg"><img src="img/s-briefkarte-vorn.webp?v=202612281938" width="820" height="636" alt="" decoding="async" loading=lazy data-a="schweb" style="--w:62.10%;--m:-6.97%;--i:2;--r0:-6deg"></div></div>
+  <div class="text" data-a="auf" style="--i:2">
     <p class="idee">Idee</p>
     <h3>Briefkarte</h3>
     <p class="satz">Für ein paar Zeilen von Hand: an Gastgeber nach einem Abend, an Geschäftspartner, an Kollegen.</p>
-    <p class="wozu">Vorn das Logo auf der Tapete aus dem Zweig, hinten Linien zum Schreiben und unten Telefon, E-Mail und Instagram.</p>
+    <p class="wozu">Vorn das Logo auf der Tapete aus dem Stempel, hinten Linien zum Schreiben und unten Telefon, E-Mail und Instagram.</p>
     <p class="format">A6 quer, 148 × 105 mm · Vorder- und Rückseite</p>
-    <div class="knoepfe"><a class="knopf" href="pdf/rudi-san-briefkarte.pdf?v=202611191559" target="_blank" rel="noopener"><span>PDF in Originalgrösse</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></i></a></div>
+    <div class="knoepfe"><a class="knopf" href="pdf/rudi-san-briefkarte.pdf?v=202612281938" target="_blank" rel="noopener"><span>PDF in Originalgrösse</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></i></a></div>
   </div>
-</article><article class="stueck" id="angebot" data-a>
-  <div class="karton"><div class="reihe"><img src="img/angebot-deckblatt.webp?v=202611191559" width="989" height="1400" alt="" decoding="async" loading=lazy style="--w:30.89%"><img src="img/angebot-menue.webp?v=202611191559" width="990" height="1400" alt="" decoding="async" loading=lazy style="--w:30.89%"><img src="img/angebot-leistungen.webp?v=202611191559" width="990" height="1400" alt="" decoding="async" loading=lazy style="--w:30.89%"></div></div>
-  <div class="text">
+</article><article class="stueck" id="angebot">
+  <div class="karton" data-a="gross"><div class="reihe"><img src="img/s-angebot-deckblatt.webp?v=202612281938" width="592" height="762" alt="" decoding="async" loading=lazy data-a="schweb" style="--w:44.82%;--m:-6.97%;--i:1;--r0:4deg"><img src="img/s-angebot-menue.webp?v=202612281938" width="592" height="761" alt="" decoding="async" loading=lazy data-a="schweb" style="--w:44.82%;--m:-6.97%;--i:2;--r0:-6deg"><img src="img/s-angebot-leistungen.webp?v=202612281938" width="592" height="761" alt="" decoding="async" loading=lazy data-a="schweb" style="--w:44.82%;--m:-6.97%;--i:3;--r0:8deg"></div></div>
+  <div class="text" data-a="auf" style="--i:2">
     <p class="idee">Idee</p>
     <h3>Angebots&shy;vorlage</h3>
     <p class="satz">Deckblatt mit Anlass, Datum, Ort und Gästen, danach Menüvorschlag mit Ablauf und die Seite mit den Leistungen.</p>
     <p class="wozu">Alles in eckigen Klammern füllt Rudi für jede Anfrage selbst aus, auch die Beträge.</p>
     <p class="format">A4, 210 × 297 mm · drei Seiten</p>
-    <div class="knoepfe"><a class="knopf" href="pdf/rudi-san-angebot.pdf?v=202611191559" target="_blank" rel="noopener"><span>PDF in Originalgrösse</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></i></a></div>
+    <div class="knoepfe"><a class="knopf" href="pdf/rudi-san-angebot.pdf?v=202612281938" target="_blank" rel="noopener"><span>PDF in Originalgrösse</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></i></a></div>
   </div>
-</article><article class="stueck" id="rechnung" data-a>
-  <div class="karton"><div class="reihe"><img src="img/rechnung-seite.webp?v=202611191559" width="989" height="1400" alt="" decoding="async" loading=lazy style="--w:50.63%"></div></div>
-  <div class="text">
+</article><article class="stueck" id="rechnung">
+  <div class="karton" data-a="gross"><div class="reihe"><img src="img/s-rechnung-seite.webp?v=202612281938" width="852" height="1130" alt="" decoding="async" loading=lazy data-a="schweb" style="--w:64.57%;--m:-6.97%;--i:1;--r0:4deg"></div></div>
+  <div class="text" data-a="auf" style="--i:2">
     <p class="idee">Idee</p>
     <h3>Rechnungs&shy;vorlage</h3>
     <p class="satz">Die Rechnung im selben Kleid wie Angebot und Briefbogen.</p>
     <p class="wozu">Anschrift, Steuernummer, Beträge und Bankverbindung trägt Rudi selbst ein, alle Felder stehen in eckigen Klammern.</p>
     <p class="format">A4, 210 × 297 mm</p>
-    <div class="knoepfe"><a class="knopf" href="pdf/rudi-san-rechnung.pdf?v=202611191559" target="_blank" rel="noopener"><span>PDF in Originalgrösse</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></i></a></div>
+    <div class="knoepfe"><a class="knopf" href="pdf/rudi-san-rechnung.pdf?v=202612281938" target="_blank" rel="noopener"><span>PDF in Originalgrösse</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></i></a></div>
   </div>
-</article></section><section class="gruppe"><header class="kopf" data-a><h2>Für Gäste und Küche</h2><p>Was Rudi verschickt, mitgibt oder bei der Vorbereitung braucht.</p></header><article class="stueck" id="postkarten" data-a>
-  <div class="karton"><div class="reihe"><img src="img/postkarten-teller.webp?v=202611191559" width="1400" height="995" alt="" decoding="async" loading=lazy style="--w:47.84%"><img src="img/postkarten-pass.webp?v=202611191559" width="1400" height="995" alt="" decoding="async" loading=lazy style="--w:47.84%"></div><div class="reihe"><img src="img/postkarten-events.webp?v=202611191559" width="1400" height="992" alt="" decoding="async" loading=lazy style="--w:47.84%"><img src="img/postkarten-rueckseite.webp?v=202611191559" width="1400" height="995" alt="" decoding="async" loading=lazy style="--w:47.84%"></div></div>
-  <div class="text">
+</article></section><section class="gruppe"><header class="kopf" data-a="auf"><h2>Für Gäste und Küche</h2><p>Was Rudi verschickt, mitgibt oder bei der Vorbereitung braucht.</p></header><article class="stueck" id="postkarten">
+  <div class="karton" data-a="gross"><div class="reihe"><img src="img/s-postkarten-teller.webp?v=202612281938" width="815" height="632" alt="" decoding="async" loading=lazy data-a="schweb" style="--w:61.79%;--m:-6.97%;--i:1;--r0:4deg"><img src="img/s-postkarten-pass.webp?v=202612281938" width="815" height="632" alt="" decoding="async" loading=lazy data-a="schweb" style="--w:61.79%;--m:-6.97%;--i:2;--r0:-6deg"></div><div class="reihe"><img src="img/s-postkarten-events.webp?v=202612281938" width="815" height="631" alt="" decoding="async" loading=lazy data-a="schweb" style="--w:61.79%;--m:-6.97%;--i:3;--r0:8deg"><img src="img/s-postkarten-rueckseite.webp?v=202612281938" width="815" height="632" alt="" decoding="async" loading=lazy data-a="schweb" style="--w:61.79%;--m:-6.97%;--i:4;--r0:-4deg"></div></div>
+  <div class="text" data-a="auf" style="--i:2">
     <p class="idee">Idee</p>
     <h3>Postkarten</h3>
     <p class="satz">Drei Postkarten mit deinen eigenen Fotos, zum Verschicken oder als Gruss auf dem Tisch.</p>
-    <p class="wozu">Unten auf jedem Motiv die Leiste mit Monogramm und RUDI SAN, hinten Platz für Text und Anschrift.</p>
+    <p class="wozu">Unten auf jedem Motiv die Leiste mit Stempel und RUDI SAN, hinten Platz für Text und Anschrift.</p>
     <p class="format">A6 quer, 148 × 105 mm · drei Motive und Rückseite</p>
-    <div class="knoepfe"><a class="knopf" href="pdf/rudi-san-postkarten.pdf?v=202611191559" target="_blank" rel="noopener"><span>PDF in Originalgrösse</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></i></a></div>
+    <div class="knoepfe"><a class="knopf" href="pdf/rudi-san-postkarten.pdf?v=202612281938" target="_blank" rel="noopener"><span>PDF in Originalgrösse</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></i></a></div>
   </div>
-</article><article class="stueck" id="rezeptkarte" data-a>
-  <div class="karton"><div class="reihe"><img src="img/rezeptkarte-karte.webp?v=202611191559" width="1400" height="995" alt="" decoding="async" loading=lazy style="--w:100.00%"></div></div>
-  <div class="text">
+</article><article class="stueck" id="rezeptkarte">
+  <div class="karton" data-a="gross"><div class="reihe"><img src="img/s-rezeptkarte-karte.webp?v=202612281938" width="1504" height="1122" alt="" decoding="async" loading=lazy data-a="schweb" style="--w:113.94%;--m:-6.97%;--i:1;--r0:4deg"></div></div>
+  <div class="text" data-a="auf" style="--i:2">
     <p class="idee">Idee</p>
     <h3>Rezeptkarte</h3>
     <p class="satz">Für Rezepte, die Rudi Gästen mitgibt oder für sich festhält.</p>
     <p class="wozu">Oben das Gericht, links die Zutaten, rechts die Zubereitung. Alles wird von Hand oder am Rechner eingetragen.</p>
     <p class="format">A6 quer, 148 × 105 mm</p>
-    <div class="knoepfe"><a class="knopf" href="pdf/rudi-san-rezeptkarte.pdf?v=202611191559" target="_blank" rel="noopener"><span>PDF in Originalgrösse</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></i></a></div>
+    <div class="knoepfe"><a class="knopf" href="pdf/rudi-san-rezeptkarte.pdf?v=202612281938" target="_blank" rel="noopener"><span>PDF in Originalgrösse</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></i></a></div>
   </div>
-</article><article class="stueck" id="block" data-a>
-  <div class="karton"><div class="reihe"><img src="img/block-mise-en-place.webp?v=202611191559" width="987" height="1400" alt="" decoding="async" loading=lazy style="--w:48.17%"><img src="img/block-notizen.webp?v=202611191559" width="986" height="1400" alt="" decoding="async" loading=lazy style="--w:48.17%"></div></div>
-  <div class="text">
+</article><article class="stueck" id="block">
+  <div class="karton" data-a="gross"><div class="reihe"><img src="img/s-block-mise-en-place.webp?v=202612281938" width="820" height="1086" alt="" decoding="async" loading=lazy data-a="schweb" style="--w:62.10%;--m:-6.97%;--i:1;--r0:4deg"><img src="img/s-block-notizen.webp?v=202612281938" width="820" height="1087" alt="" decoding="async" loading=lazy data-a="schweb" style="--w:62.10%;--m:-6.97%;--i:2;--r0:-6deg"></div></div>
+  <div class="text" data-a="auf" style="--i:2">
     <p class="idee">Idee</p>
     <h3>Block für die Küche</h3>
     <p class="satz">Zwei Blätter für den Block: Notizen mit Linien und eine Liste für die Mise en place mit Menge und Häkchen.</p>
     <p class="wozu">Für Vorbereitung, Einkauf und Absprachen vor einem Event. Gedruckt und gebunden als Block.</p>
     <p class="format">A5 hoch, 148 × 210 mm · Notizen und Mise en place</p>
-    <div class="knoepfe"><a class="knopf" href="pdf/rudi-san-block.pdf?v=202611191559" target="_blank" rel="noopener"><span>PDF in Originalgrösse</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></i></a></div>
+    <div class="knoepfe"><a class="knopf" href="pdf/rudi-san-block.pdf?v=202612281938" target="_blank" rel="noopener"><span>PDF in Originalgrösse</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></i></a></div>
   </div>
 </article></section>
-<section class="weiter" data-a><h2>Mehr für die Marke</h2><div class="wege"><a class="weg" href="../event/index.html"><span>Papier für den Event</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></i></a><a class="weg" href="../mappen/index.html"><span>Vorstellungsmappe</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></i></a><a class="weg" href="../sticker/index.html"><span>Sticker und Etiketten</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></i></a><a class="weg" href="../stickerei/index.html"><span>Stickerei</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></i></a><a class="weg" href="../online/index.html"><span>Instagram, WhatsApp, Mail</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></i></a><a class="weg" href="../../markenbuch/index.html"><span>Markenbuch</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></i></a></div></section>
+<section class="weiter" data-a="auf"><h2>Mehr für die Marke</h2><div class="wege"><a class="weg" href="../event/index.html"><span>Papier für den Event</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></i></a><a class="weg" href="../mappen/index.html"><span>Vorstellungsmappe</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></i></a><a class="weg" href="../sticker/index.html"><span>Sticker und Etiketten</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></i></a><a class="weg" href="../stickerei/index.html"><span>Stickerei</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></i></a><a class="weg" href="../online/index.html"><span>Instagram, WhatsApp, Mail</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></i></a><a class="weg" href="../../markenbuch/index.html"><span>Markenbuch</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></i></a></div></section>
 <footer class="schluss"><img class="logo" src="../../markenbuch/dateien/rudi-san-kombi-fuer-hell.svg" width="544" height="318" alt="RUDI SAN Private Chef"><span>Ideen für Rudolf Napieraj · alle Fotos aus seinen eigenen Aufnahmen · ein Entwurf von Tasty Studios</span></footer>
-<script>(function(){var z=[].slice.call(document.querySelectorAll('[data-a]'));if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){z.forEach(function(x){x.classList.add('da')});return}
-var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){io.unobserve(x.target);x.target.classList.add('da')}})},{rootMargin:'0px 0px -6% 0px'});z.forEach(function(x){io.observe(x)});
+<script>(function(){var z=[].slice.call(document.querySelectorAll('[data-a]')),ruhig=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function start(){if(!('IntersectionObserver' in window)||ruhig){z.forEach(function(x){x.classList.add('da')});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){io.unobserve(x.target);x.target.classList.add('da')}})},{rootMargin:'0px 0px -4% 0px'});z.forEach(function(x){io.observe(x)});
+var dr=[].slice.call(document.querySelectorAll('[data-drift]')),t=0;function lauf(){t=0;if(innerWidth<900){return}var vh=innerHeight,w=dr.map(function(el){var r=el.getBoundingClientRect(),g=vh*.65+r.height/2;return Math.max(-g,Math.min(g,r.top+r.height/2-vh/2))});
+dr.forEach(function(el,i){el.style.translate='0 '+(w[i]*+el.getAttribute('data-drift')).toFixed(1)+'px'})}
+addEventListener('scroll',function(){if(!t)t=requestAnimationFrame(lauf)},{passive:true});lauf()}
+if(window.__los)start();else addEventListener('los',start,{once:true});
 addEventListener('pageshow',function(ev){if(ev.persisted)z.forEach(function(x){x.classList.add('da')})});})();</script>
-<script src="../besuch.js?v=1795077027" defer></script>
+<script src="../besuch.js?v=1798483431" defer></script>
 </body>
 </html>
