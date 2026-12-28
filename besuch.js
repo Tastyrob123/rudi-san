@@ -20,8 +20,10 @@
 
   function zufall() { return Math.random().toString(36).slice(2, 10); }
   var besucher = '', sitzung = '';
-  try { besucher = localStorage.getItem('mb-b') || zufall(); localStorage.setItem('mb-b', besucher); } catch (e) { besucher = zufall(); }
-  try { sitzung = sessionStorage.getItem('mb-s') || zufall(); sessionStorage.setItem('mb-s', sitzung); } catch (e) { sitzung = zufall(); }
+  besucher = zufall(); sitzung = besucher;   // seit 28.12.2026 keine Kennung im Browser, alte werden entfernt
+  try { localStorage.removeItem('mb-b'); sessionStorage.removeItem('mb-s'); } catch (e) {}
+  // Impressum und Datenschutz nur zählen, wenn jemand direkt dort einsteigt
+  if (/(impressum|datenschutz)/.test(location.pathname) && document.referrer.indexOf(location.host) >= 0) return;
   var aufruf = zufall();
   var ua = navigator.userAgent;
   var geraet = /iPad|Tablet/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) ? 'Tablet'
